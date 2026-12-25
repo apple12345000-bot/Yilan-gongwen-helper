@@ -1,0 +1,33 @@
+.ygh-panel{--ygh-primary:#2563eb;--ygh-primary2:#0ea5e9;--ygh-ink:#0f172a;--ygh-muted:#64748b;--ygh-line:#e2e8f0;position:fixed;right:14px;bottom:14px;z-index:2147483647;width:360px;max-width:calc(100vw - 24px);max-height:84vh;overflow-y:auto;background:#fff;color:var(--ygh-ink);border:1px solid var(--ygh-line);border-radius:16px;box-shadow:0 16px 40px rgba(15,40,90,.22);font:14px/1.55 "Microsoft JhengHei",system-ui,sans-serif}
+.ygh-head{background:linear-gradient(120deg,var(--ygh-primary),var(--ygh-primary2));color:#fff;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;cursor:move;user-select:none;border-radius:16px 16px 0 0}
+.ygh-head h4{margin:0;font-size:16px;color:#fff}
+.ygh-head .ygh-ver{font-size:11px;opacity:.9}
+.ygh-panel.ygh-collapsed .ygh-tabs,.ygh-panel.ygh-collapsed .ygh-panes{display:none!important}
+.ygh-panel.ygh-collapsed{width:auto!important}
+.ygh-head .ygh-toggle{font-size:12px;background:rgba(255,255,255,.2);padding:2px 8px;border-radius:99px}
+.ygh-tabs{display:flex;background:#f1f5f9;border-bottom:1px solid var(--ygh-line)}
+.ygh-tabs button{flex:1;background:none;border:0;border-top:3px solid transparent;padding:9px 2px;font:inherit;font-size:13px;color:var(--ygh-muted);cursor:pointer}
+.ygh-tabs button.ygh-on{background:#fff;color:var(--ygh-primary);font-weight:700;border-top-color:var(--ygh-primary)}
+.ygh-panes{padding:14px}
+.ygh-pane{display:none}.ygh-pane.ygh-on{display:block}
+.ygh-card{background:#f8fafc;border:1px solid var(--ygh-line);border-radius:12px;padding:12px;margin-bottom:10px}
+.ygh-card>b{font-size:14px}
+.ygh-card p{margin:4px 0 10px;font-size:12px;color:var(--ygh-muted)}
+.ygh-btn{background:var(--ygh-primary);color:#fff;border:0;border-radius:10px;padding:9px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;margin:2px 4px 2px 0}
+.ygh-btn2{background:#fff;color:var(--ygh-primary);border:1px solid var(--ygh-line);border-radius:10px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer;margin:2px 4px 2px 0}
+.ygh-btn:hover,.ygh-btn2:hover{filter:brightness(.96)}
+.ygh-warn{background:#fff7ed;border-color:#fed7aa}.ygh-warn p{color:#9a3412}
+.ygh-note{font-size:12px;color:var(--ygh-muted);margin-top:6px}
+.ygh-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0;font-size:13px}
+.ygh-row label{display:flex;align-items:center;gap:5px}
+.ygh-preview{background:#eff6ff;border-radius:8px;padding:8px 10px;font-size:12px;color:#1e40af;word-break:break-all;margin-top:8px}
+.ygh-swatches{display:flex;gap:8px;margin:8px 0}
+.ygh-sw{width:30px;height:30px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.ygh-sw.ygh-on{border-color:#0f172a}
+.ygh-panel input[type=range]{flex:1;min-width:90px}
+.ygh-panel select,.ygh-panel input[type=text]{font:inherit;font-size:13px;padding:6px;border:1px solid var(--ygh-line);border-radius:8px}
+.ygh-copy-btn{margin-left:6px;padding:2px 9px;font-size:12px;border:1px solid #bfdbfe;background:#eff6ff;color:#2563eb;border-radius:99px;cursor:pointer;white-space:nowrap}
+tr.ygh-due-soon>td{background:#fff3bf!important}
+tr.ygh-overdue>td{background:#ffe3e3!important}
+.ygh-legend{display:flex;gap:12px;font-size:12px;color:var(--ygh-muted)}
+.ygh-dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
